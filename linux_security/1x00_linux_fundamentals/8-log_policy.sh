@@ -1,11 +1,10 @@
 #!/bin/bash
-
 DIR="$1"
 GROUP="$2"
 
 mkdir -p "$DIR"
 chown root:$2 "$DIR"
-chmod 2750 "$1"
+chmod 2750 $1
 
 cat > /etc/logrotate.d/app <<EOF
 $DIR/*.log {
