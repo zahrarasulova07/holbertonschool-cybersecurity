@@ -4,7 +4,7 @@ DIR="$1"
 GROUP="$2"
 
 mkdir -p "$DIR"
-chown root:"$GROUP" "$DIR"
+chown root:$2 "$DIR"
 chmod 2750 "$DIR"
 
 cat > /etc/logrotate.d/app <<EOF
