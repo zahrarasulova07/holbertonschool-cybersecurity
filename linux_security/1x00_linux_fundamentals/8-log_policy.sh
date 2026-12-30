@@ -13,7 +13,7 @@ $DIR/*.log {
     missingok
     notifempty
     compress
-    create 0640 root $GROUP
+    create 0640 root $2
 }
 EOF
 
