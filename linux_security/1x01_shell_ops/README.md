@@ -54,3 +54,20 @@ This task uses sed and regular expressions to replace valid IPv4 addresses with 
 
 ### Flag
 `3f5c4a6f471f624d856932e94fa1f3ab`
+
+## 4. The Advanced Filter
+
+### Description
+This task uses ls -l and awk to list filenames of files larger than 1024 bytes.
+
+### Script
+`4-heavy_files.sh`
+
+### Steps
+1. Used `ls -l` to list directory contents.
+2. Used `awk` to check file sizes greater than 1024 bytes.
+3. Printed only the filenames of matching files.
+4. Tested the script on `/srv/data`.
+
+### Flag
+`bb664cf8e9d11de6dd43cb6d9e7e4ae2`
