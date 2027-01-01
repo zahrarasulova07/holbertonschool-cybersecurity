@@ -89,3 +89,21 @@ This task automates user account cleanup by checking whether usernames exist bef
 
 ### Flag
 `1c0422abea9ce82cfc598d118cb2da33`
+
+## 6. The Port Waiter
+
+### Description
+This task uses an until loop to wait until port 80 is listening on the specified host.
+
+### Script
+`6-wait_for.sh`
+
+### Steps
+1. Used `nc -z` to check whether port 80 is open.
+2. Used an `until` loop to repeat the check.
+3. Printed "Waiting..." every second while the port was unavailable.
+4. Printed "Service UP!" when the port became available.
+5. Tested the script on localhost using lab-run.
+
+### Flag
+`00994f180dc87a6e8b7b1bbaaca28c3b`
