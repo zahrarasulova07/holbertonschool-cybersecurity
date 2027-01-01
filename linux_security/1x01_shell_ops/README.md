@@ -36,3 +36,21 @@ This task uses `find` and `xargs` to rename all `.log` files in a directory by a
 
 ### Flag
 `503e1020b5ffdbf3854170fedf122147`
+
+## 3. The Anonymizer
+
+### Description
+This task uses sed and regular expressions to replace valid IPv4 addresses with [REDACTED_IP].
+
+### Script
+`3-anonymize.sh`
+
+### Steps
+1. Used sed with extended regular expressions.
+2. Matched valid IPv4 addresses.
+3. Replaced each matched IP with [REDACTED_IP].
+4. Printed the result to stdout without modifying the original file.
+5. Tested the script on /etc/app.conf using lab-run.
+
+### Flag
+`3f5c4a6f471f624d856932e94fa1f3ab`
