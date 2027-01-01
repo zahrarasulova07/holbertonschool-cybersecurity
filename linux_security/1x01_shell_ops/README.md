@@ -107,3 +107,20 @@ This task uses an until loop to wait until port 80 is listening on the specified
 
 ### Flag
 `00994f180dc87a6e8b7b1bbaaca28c3b`
+
+## 7. The Log Rotator
+
+### Description
+Automates log file rotation by compressing log files larger than 1KB and moving them into a backups directory.
+
+### Steps
+1. Created a Bash script named `7-rotate.sh`.
+2. Checked whether the provided path is a valid directory.
+3. Created a `backups` directory using `mkdir -p`.
+4. Checked the size of each `.log` file using `stat`.
+5. Compressed files larger than 1KB using `gzip`.
+6. Moved compressed files into the `backups` directory.
+7. Displayed a message for smaller files.
+
+### Flag
+`ea552a081d1c4521e5600ee749ba6444`
