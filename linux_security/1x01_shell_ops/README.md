@@ -71,3 +71,21 @@ This task uses ls -l and awk to list filenames of files larger than 1024 bytes.
 
 ### Flag
 `bb664cf8e9d11de6dd43cb6d9e7e4ae2`
+
+## 5. The User Cleaner
+
+### Description
+This task automates user account cleanup by checking whether usernames exist before locking their accounts.
+
+### Script
+`5-cleanup.sh`
+
+### Steps
+1. Read usernames from the input file line by line using a while loop.
+2. Used `id` to check whether each user exists.
+3. Used `usermod -L` to lock existing user accounts.
+4. Printed a message for locked and missing users.
+5. Tested the script on `/opt/hr/to_delete.txt`.
+
+### Flag
+`1c0422abea9ce82cfc598d118cb2da33`
